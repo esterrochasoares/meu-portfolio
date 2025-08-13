@@ -18,8 +18,27 @@
     color: white;
   }
 
-  fieldset {
-    background-color: white;
+  input ,textarea{
+    background-color: white !important;
+  }
+
+  /* Garante que o texto digitado apareça */
+  input,
+  textarea {
+    color: #050f0b !important; // texto visível
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Garante que o placeholder apareça */
+  input::placeholder,
+  textarea::placeholder {
+    color: #888 !important;
+  }
+
+  /* Ajusta a cor do label */
+  label {
+    color: #050f0b;
   }
 }
 

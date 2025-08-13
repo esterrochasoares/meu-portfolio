@@ -11,12 +11,13 @@ const labelsFirst = [
     "JavaScript",
     "HTML5",
     "CSS3",
-    "SASS",
-    "Flask",
-    "Python",
+    "C",
+    "jQuery",
+    "Java",
     "SQL",
     "PostgreSQL",
-    "Postman"
+    "Postman",
+    "wordpress"
 ];
 
 const labelsSecond = [
@@ -25,20 +26,13 @@ const labelsSecond = [
     "Docker",
     "AWS",
     "Azure",
-    "Linux",
-    "Snowflake",
-    "Pandas",
-    "Selenium",
+    "Linux"
 ];
 
 const labelsThird = [
     "OpenAI",
     "Groq",
     "LangChain",
-    "Qdrant",
-    "Hugging Face",
-    "LlamaIndex",
-    "Streamlit",
 ];
 
 function Expertise() {
