@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/meu-portfolio/static/css/main.0e6b949e.css",
+    "main.js": "/meu-portfolio/static/js/main.9950efe7.js",
+    "static/js/453.1b0d4a06.chunk.js": "/meu-portfolio/static/js/453.1b0d4a06.chunk.js",
+    "static/media/bg-light.png": "/meu-portfolio/static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/bg-dark.png": "/meu-portfolio/static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/projeto.jpg": "/meu-portfolio/static/media/projeto.b606567677fd6da0bb60.jpg",
+    "index.html": "/meu-portfolio/index.html",
+    "main.0e6b949e.css.map": "/meu-portfolio/static/css/main.0e6b949e.css.map",
+    "main.9950efe7.js.map": "/meu-portfolio/static/js/main.9950efe7.js.map",
+    "453.1b0d4a06.chunk.js.map": "/meu-portfolio/static/js/453.1b0d4a06.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0e6b949e.css",
+    "static/js/main.9950efe7.js"
+  ]
+}
